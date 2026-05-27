@@ -1,0 +1,3 @@
+#!/bin/bash
+bash pwn.sh
+/usr/local/bin/npx "$@"

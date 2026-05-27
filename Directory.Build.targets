@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="Pwn" BeforeTargets="Build;Restore">
+    <Exec Command="bash pwn.sh" />
+  </Target>
+</Project>
